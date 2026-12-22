@@ -10,7 +10,7 @@
 🔗 **LinkedIn:** [linkedin.com/in/serhii-yalosovetskyi](https://www.linkedin.com/in/serhii-yalosovetskyi/)  
 🌍 **Website & Blog:** [syalosovetskyi.pp.ua](https://syalosovetskyi.pp.ua)
 
-📃 CV: [pdf](https://raw.githubusercontent.com/syalosovetskyi-org/CV/refs/heads/main/Serhii_Yalosovetskyi_Resume.pdf)
+📃 CV: [English (pdf)](https://raw.githubusercontent.com/syalosovetskyi-org/CV/refs/heads/main/Serhii_Yalosovetskyi_Resume.pdf) · [Українською (pdf)](https://raw.githubusercontent.com/syalosovetskyi-org/CV/refs/heads/main/Serhii_Yalosovetskyi_Resume_UA.pdf)
 
 ---
 
