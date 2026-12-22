@@ -7,7 +7,8 @@
 📧 **Email:** [serg.yalosovetsky@gmail.com](mailto:serg.yalosovetsky@gmail.com)  
 📱 **Telegram:** [@ozzzimandiya](https://t.me/ozzzimandiya)  
 🌐 **GitHub:** [github.com/syalosovetskyi](https://github.com/syalosovetskyi)  
-🔗 **LinkedIn:** [linkedin.com/in/serhii-yalosovetskyi](https://www.linkedin.com/in/serhii-yalosovetskyi/)
+🔗 **LinkedIn:** [linkedin.com/in/serhii-yalosovetskyi](https://www.linkedin.com/in/serhii-yalosovetskyi/)  
+🌍 **Website & Blog:** [syalosovetskyi.pp.ua](https://syalosovetskyi.pp.ua)
 
 📃 CV: [pdf](https://raw.githubusercontent.com/syalosovetskyi-org/CV/refs/heads/main/Serhii_Yalosovetskyi_Resume.pdf)
 
@@ -134,13 +135,17 @@ AI assistant for personal Telegram history, built end-to-end as a production sys
 - Implemented an NLP entity-extraction pipeline (persons, topics, dates) enabling intelligent topic-based chat routing when no explicit contact is named.
 - Stack: Python, FastAPI, PostgreSQL, ChromaDB, vLLM, SGLang, Docker, Next.js.
 
+### ✅ [Personal Site & Engineering Blog](https://syalosovetskyi.pp.ua) — *syalosovetskyi.pp.ua*
+- Self-built Astro site and technical blog documenting a self-hosted "AI home mesh" — local LLM inference, self-hosted infrastructure and reverse-engineering write-ups.
+- Static build with CI auto-deploy to a self-managed nginx/VPS, Let's Encrypt TLS, and client-side full-text search (Pagefind).
+
 ### ✅ [UnitedHelp](https://github.com/serg-yalosovetsky/united_help) — *United Help Ukraine*
 - Established infrastructure for web and mobile apps for volunteer coordination, with real-time tracking that accelerated task completion.
 - Crafted backend features prioritizing tasks to resolve three critical issues affecting user satisfaction.
 - Designed and launched a Flutter mobile platform, streamlining assignment tracking and cutting coordination time by one-third.
 
-### ✅ [Portfolio Website](https://arbolev.pro)
-- Built a SvelteKit site with landing page, portfolio, about section, request forms (Telegram integration) and a blog.
+### ✅ [arbolev.pro](https://arbolev.pro) — *commercial website (client project)*
+- Built a production SvelteKit + Tailwind marketing site with landing page, services, request forms (Telegram integration) and a blog.
 
 ### ✅ [SongLyrics App](https://github.com/serg-yalosovetsky/songs)
 - Flutter app to search and store song lyrics offline, resolving three major performance challenges from user feedback.
