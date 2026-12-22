@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="1.jpg" alt="Serhii Yalosovetskyi" width="160" style="border-radius:50%;object-fit:cover">
+</p>
+
 # **Senior Backend & Platform Engineer — MLOps / LLM Systems**
 
 📧 **Email:** [serg.yalosovetsky@gmail.com](mailto:serg.yalosovetsky@gmail.com)  
@@ -6,6 +10,7 @@
 🔗 **LinkedIn:** [linkedin.com/in/serhii-yalosovetskyi](https://www.linkedin.com/in/serhii-yalosovetskyi/)
 
 📃 CV: [pdf](https://raw.githubusercontent.com/syalosovetskyi-org/CV/refs/heads/main/Serhii_Yalosovetskyi_Resume.pdf)
+
 ---
 
 ## **Summary**
@@ -143,8 +148,8 @@ AI assistant for personal Telegram history, built end-to-end as a production sys
 ---
 
 ## 🎓 **Education**
-**Bachelor's Degree in Informatics and Computer Engineering**
-**National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institute"**
+**Bachelor's Degree in Informatics and Computer Engineering**  
+**National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institute"**  
 *2014 – 2018*
 
 ---
